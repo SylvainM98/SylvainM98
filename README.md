@@ -15,10 +15,10 @@ Rust | PHP / Laravel | Node.js / Express | Angular | Kotlin | Docker | PostgreSQ
 ## Recent work
 
 - API REST in Rust aggregating multiple OSINT sources for phone number intelligence (PhoneInfoga, Ignorant, ARCEP), with Redis caching, JWT auth, and LLM-powered analysis
-- National payment tracking application at Urssaf (Laravel + Angular + MariaDB)
+- National bank transfer rejection tracking application at Urssaf (Laravel + Angular + MariaDB)
 - Fiber eligibility API at VINCI Energies (Express.js + PostGIS + Docker)
 - Android app in Kotlin with offline-first sync
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/sylvain-molinier-9a1319137)
+- [LinkedIn](https://www.linkedin.com/in/sylvain-molinier)
