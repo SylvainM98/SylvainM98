@@ -15,7 +15,8 @@ Rust | PHP / Laravel | Node.js / Express | Angular | Kotlin | Docker | PostgreSQ
 
 ## Recent work
 
-- Phone number intelligence API in Rust (ARCEP, OVH Telecom, SearXNG, LLM analysis) with Redis caching, JWT auth, rate limiting and ClamAV integration
+- [**runapk**](https://sylvainm98.github.io/runapk/) - Rust CLI to build, install and launch Android apps from the terminal, with first-class WSL `adb.exe` bridging and agent-friendly JSON. Published on crates.io (`cargo install runapk`)
+- Phone number intelligence API in Rust
 - National bank transfer rejection tracking application at Urssaf (Laravel + Angular + MariaDB)
 - Fiber eligibility API at VINCI Energies (Express.js + PostGIS + Docker)
 - Android caller ID app in Kotlin with CallScreeningService
